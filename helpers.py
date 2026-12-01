@@ -52,12 +52,6 @@ def show_championship(drivers, points):
     
     for i in range(len(sorted_drivers)):
         print(f"({i+1})  {sorted_drivers[i]} - {sorted_points[i]}")
-    
-    if len(sorted_drivers) >= 3:
-        podium = sorted_drivers[:3]
-        print(f"THE TOP 3 DRIVERS THIS SEASON WAS {", ".join(podium)}")
-    else:
-        print("There were not enough drivers for a podium.")
         
     if len(sorted_drivers) > 0:
         print(f"\nYOUR WORLD CHAMPION IS...\n{sorted_drivers[0].upper()}")
